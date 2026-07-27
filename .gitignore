@@ -1,0 +1,16 @@
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Zips and junk
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
